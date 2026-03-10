@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "bugva",
+  "version": "${version}",
+  "name": "Bugva",
+  "description": "A server-side Fabric mod that intentionally recreates annoying Bedrock-style bugs in Java Edition.",
+  "authors": [
+    "Recan"
+  ],
+  "license": "All-Rights-Reserved",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.bugva.BugvaMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.2",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
